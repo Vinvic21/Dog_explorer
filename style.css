@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    
+}
+h1 {
+    margin-bottom: 10px;
+    color: #444;
+}
+header {
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+
+}
+#controls {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 20px;
+
+}
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 20px;
+    
+}
+#breeds {
+    text-align: left;
+    padding: 10px;
+    height: 500px;
+    width: 650px;
+    overflow-y: scroll;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+#facts{
+    text-align: left;
+    padding: 10px;
+    height: 500px;
+    width: 650px;
+    overflow-y: hidden;
+    overflow-x: auto;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+
+#breed-details{
+    text-align: left;
+    padding: 10px;
+    height: 500px;
+    width: 650px;
+    overflow-y: scroll;
+    overflow-x: auto;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+#groups{
+    text-align: left;
+    padding: 10px;
+    height: 500px;
+    width: 650px;
+    overflow-y: scroll;
+    overflow-x: auto;
+    border-radius: 10px;
+    border: 1px solid black;
+
+}
+#breeds::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 10px;
+}
