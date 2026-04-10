@@ -82,3 +82,30 @@ async function fetchGroups() {
     }
 }
 document.getElementById('load-groups-btn').addEventListener('click', fetchGroups)
+
+async function fetchBreedDetails() {
+    const detailsList = document.getElementById('breed-info');
+
+    detailsList.innerHTML = 'LOading...';
+     
+    try {
+        const response = await fetch ('https://dogapi.dog/api/v2//breeds/');
+        const data = response.json();
+        const details = data.data;
+
+        detailsList.innerHTML = details
+        .map(function (detail){
+            return `
+            <div>
+            <h2> ${detail.id}</h2>
+            </div>
+            `
+        }).join('')
+
+
+    } catch(errror) {
+    detailsList.innerHTML = 'Failed to load breed details'
+    console.log('error fetching details', error)
+    }
+}
+document.getElementById('load-details-btn').addEventListener('click', fetchBreedDetails)
